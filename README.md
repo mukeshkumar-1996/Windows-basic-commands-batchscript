@@ -19,7 +19,6 @@ Execute the necessary commands/batch file for the desired output.
 
 
 
-
 # WINDOWS COMMANDS:
 ## Exercise 1: Basic Directory and File Operations
 Create a directory named "my-folder"
